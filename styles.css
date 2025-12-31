@@ -32,11 +32,11 @@ code {
     padding: 15px 20px;
     color: #333;
     text-decoration: none;
-    border-top: 1px solid #ddd;
+    border-top: 1px solid #616161;
 }
 
 .nav-link:hover {
-    background-color: #eee;
+    background-color: #ffffff;
 }
 
 #main-doc {
